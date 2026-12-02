@@ -6,10 +6,10 @@
 Summary:	Libqrtr-glib is a glib-based library to use and manage the QRTR (Qualcomm IPC Router) bus.
 Name:		libqrtr-glib
 Version:	1.4.0
-Release:	1
+Release:	2
 License:	LGPLv2+
 Group:		System/Libraries
-Url:		https://cgit.freedesktop.org/libqrtr-glib
+Url:		https://gitlab.freedesktop.org/mobile-broadband/libqrtr-glib/
 Source0:	https://gitlab.freedesktop.org/mobile-broadband/libqrtr-glib/-/archive/%{version}/libqrtr-glib-%{version}.tar.bz2
 
 BuildRequires:	meson
